@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/Nikhil962006/DSA-Practice/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/Nikhil962006/DSA-Practice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Nikhil962006/DSA-Practice/tree/master/0189-rotate-array) |
+| [0229-majority-element-ii](https://github.com/Nikhil962006/DSA-Practice/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Nikhil962006/DSA-Practice/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Nikhil962006/DSA-Practice/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/Nikhil962006/DSA-Practice/tree/master/0455-assign-cookies) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Nikhil962006/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/Nikhil962006/DSA-Practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Nikhil962006/DSA-Practice/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Nikhil962006/DSA-Practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Nikhil962006/DSA-Practice/tree/master/0268-missing-number) |
 ## String
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Nikhil962006/DSA-Practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Nikhil962006/DSA-Practice/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Nikhil962006/DSA-Practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Nikhil962006/DSA-Practice/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/Nikhil962006/DSA-Practice/tree/master/0455-assign-cookies) |
@@ -104,10 +107,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Nikhil962006/DSA-Practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Nikhil962006/DSA-Practice/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Nikhil962006/DSA-Practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Nikhil962006/DSA-Practice/tree/master/0229-majority-element-ii) |
 ## Binary Search
 |  |
 | ------- |
